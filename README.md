@@ -189,13 +189,11 @@ Leia [`CONTRIBUTING.md`](CONTRIBUTING.md) e o
 
 ## Licença
 
-A licença ainda **não foi definida**. Veja a recomendação e as alternativas em
-[`LICENCA-NOTA.md`](LICENCA-NOTA.md). Até a decisão final, nenhum uso deve
-pressupor uma licença concedida.
+A licença ainda não foi definida. Até a decisão final, nenhum uso deve pressupor uma licença concedida.
 
 ## Autor
 
-
+Projeto pessoal de Tulio Zanini, engenheiro de software sênior. Textos e discussão em https://ztulio.substack.com/
 ---
 
 *Ideia central para levar adiante: medir o atendimento não apenas pela
